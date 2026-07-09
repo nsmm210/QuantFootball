@@ -1,0 +1,22 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: quantfootball_backend
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+    volumes:
+      - ./fifa_world_cup_2026.db:/app/fifa_world_cup_2026.db
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: quantfootball_frontend
+    ports:
+      - "80:80"
+    restart: unless-stopped
+    depends_on:
+      - backend

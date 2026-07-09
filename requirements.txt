@@ -6,7 +6,7 @@ scipy==1.13.1
 # Componente de Interfaz Gráfica (Frontend Migrated to React/Vite)
 
 # Calidad y Testing
-pytest==8.2.2
+pytest>=8.2.2
 
 # Ingesta y Datos Externos
 soccerdata>=1.9.0

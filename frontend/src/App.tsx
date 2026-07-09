@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Play, Trophy, Activity, Search, RefreshCw, ChevronDown, BarChart2, Crosshair, BookOpen, GitBranch, Moon, Sun, AlertTriangle } from 'lucide-react';
+import { Play, Trophy, Activity, Search, RefreshCw, ChevronDown, BarChart2, Crosshair, BookOpen, GitBranch, Moon, Sun } from 'lucide-react';
 import { 
   ResponsiveContainer, Tooltip as RechartsTooltip,
   XAxis, YAxis, CartesianGrid,

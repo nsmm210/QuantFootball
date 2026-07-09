@@ -197,8 +197,26 @@ MontecarloMundial/
 ### Prerequisites
 - **Python** 3.10+
 - **Node.js** 18.0+
+### 🐳 Zero-Config Run (Docker)
 
-### 1. Backend (FastAPI)
+The fastest and most professional way to run the full stack (API + Frontend + Database) is using Docker.
+
+```bash
+# Clone the repository
+git clone https://github.com/nsmm210/QuantFootball.git
+cd QuantFootball
+
+# Build and start the containers in detached mode
+docker compose up -d --build
+```
+> 🌐 **App:** `http://localhost:80`
+> 📝 **API Docs:** `http://localhost:8000/docs`
+
+---
+
+### 💻 Manual Local Setup
+
+#### 1. Backend (FastAPI)
 
 ```bash
 # Clone the repository
