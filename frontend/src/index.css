@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Outfit', sans-serif;
+  --color-primary: #00F485;
+  --color-secondary: #E6007E;
+  --color-tertiary: #00A3E0;
+  
+  --color-bg-base: var(--theme-bg-base);
+  --color-bg-panel: var(--theme-bg-panel);
+  --color-text-main: var(--theme-text-main);
+  --color-text-muted: var(--theme-text-muted);
+  --color-border-subtle: var(--theme-border-subtle);
+}
+
+@layer base {
+  :root {
+    /* Light Mode (Bright WC2026) */
+    --theme-bg-base: #f8fafc;
+    --theme-bg-panel: #ffffff;
+    --theme-text-main: #0f172a;
+    --theme-text-muted: #64748b;
+    --theme-border-subtle: #e2e8f0;
+  }
+  
+  .dark {
+    /* Dark Mode (Deep Navy WC2026) */
+    --theme-bg-base: #0D1321;
+    --theme-bg-panel: #171F33;
+    --theme-text-main: #f1f5f9;
+    --theme-text-muted: #94a3b8;
+    --theme-border-subtle: #334155;
+  }
+
+  body {
+    @apply bg-bg-base text-text-main font-sans antialiased selection:bg-secondary/30 transition-colors duration-300;
+  }
+}
+
+
+
+/* Fix for KaTeX fraction lines being reset by Tailwind v4 */
+.katex .frac-line {
+  border-bottom-width: 0.04em !important;
+  border-color: currentColor !important;
+}
